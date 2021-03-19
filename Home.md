@@ -1,21 +1,19 @@
 # Michael Noonan's Single Screen Game
-**_Michael Noonan's Single Screen Game_** is a 2D action platform game developed by Michael Noonan, which was released on March 19, 2021 for Microsoft Windows.
+**_Michael Noonan's Single Screen Game_** is a 2D action side-scroller platform game developed by Michael Noonan, which was released on March 19, 2021 for Microsoft Windows.
 ## Gameplay
-
-## Synopsis
-
+In _Michael Noonan's Single Screen Game_, the player can move left and right using either the A and D keys respectively, or the arrow keys.
 ## Development
-### Player Movement
-
+### Player Setup
+To make the character
 ### Tilemaps
-
+The tilemap that was used for the game came
 ### Cinemachine
-
-### Enemy Movement
-
+The camera views that are shown in the game
+### Enemy Setup & Movement
+To make the enemy, the player was duplicated and renamed as "Enemy" in Unity.
 ### UI & Shooting Input
-
+The
 ## Reception
-During the playtest of the game, there have been some negative feedback regarding the enemies not being destroyed
+During the playtest of the game, there have been some negative feedback regarding the enemies not getting destroyed every time the player moves towards them.
 ## References
 [Sokoban](https://www.kenney.nl/assets/sokoban). _Kenney_. Retrieved March 11, 2021.
