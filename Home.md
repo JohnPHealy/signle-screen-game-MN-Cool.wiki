@@ -13,6 +13,7 @@ The camera views that are shown in the game are that of the whole level itself, 
 To make the enemy, the player was duplicated and renamed as "Enemy" in Unity. It was shaded into a bright purple colour to differentiate from the player. Using the same Movement script for the player into the enemy makes it move at the same speed as the player, automatically. The problem was making the enemy turn after reaching an end of the platform it stands on. Fortunately, there were patrol points for an enemy to move towards, to fix that problem.
 ### UI & Shooting Input
 The game manager for the game was added, for better control over it. The score, win text, and pause menu for the game was added by adding a Canvas and then downloading TextMeshPro into Unity. The Play and Respawn buttons were added on the menu screen to replay the game after pausing it, and respawning the player, respectively.
+***
 There was also
 ## Reception
 During the first playtest of the game, there have been some negative feedback regarding the enemies not getting destroyed every time the player moves towards them. There was also no end-goal in the game, so it lacked a sense of completion at that end. There were other complaints about the elevator only going up instead of down. On a positive note however, there were good reviews of the assets looking nice and player moving just as nice, and even the elevator was considered favourable in the game.
