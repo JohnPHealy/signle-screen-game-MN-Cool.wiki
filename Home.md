@@ -1,6 +1,9 @@
 # Michael Noonan's Single Screen Game
-This Single Screen Game is a game that not only brings out the best out of 2D gameplay, but also makes life in the gaming world easier.
+This **Single Screen Game** is developed by
 ## Whiteboxing
-### Player Movement Input
+### Player Movement
+
 ### Level Design
+
 ## Playtesting
+### 
